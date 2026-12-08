@@ -1,4 +1,4 @@
-<img width="647" height="248" alt="image" src="https://github.com/user-attachments/assets/a8dd0381-8f10-42e8-b13a-3eeb316f5741" /># EX No.4.2. CUT SECTION OF SOLIDS
+# EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
 
 ## AIM: 
